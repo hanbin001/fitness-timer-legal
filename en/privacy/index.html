@@ -3,60 +3,107 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Fitness Timer Privacy Policy.">
-  <title>Privacy Policy — Fitness Timer</title>
-  <link rel="stylesheet" href="../../assets/site.css">
+  <title>Privacy Policy — RestGo</title>
+  <meta name="description" content="RestGo Privacy Policy: local-first storage, optional iCloud CloudKit sync, optional Apple Health, local network casting, and on-device intelligence.">
+  <link rel="stylesheet" href="../../style.css">
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to main content</a>
-  <header>
-    <p>Fitness Timer</p>
-    <h1>Privacy Policy</h1>
-    <p>Last updated: July 20, 2026</p>
-    <nav aria-label="Legal pages"><ul><li><a aria-current="page" href="./">Privacy</a></li><li><a href="../terms/">Terms</a></li><li><a href="../support/">Support</a></li></ul></nav>
-    <nav aria-label="Language"><ul><li><a href="../../">English</a></li><li>日本語 (coming soon)</li><li>한국어 (coming soon)</li></ul></nav>
-  </header>
-  <main id="main">
-    <p>Fitness Timer is published by Hanbin Wang. This Privacy Policy explains how the Fitness Timer app handles information. It applies to the app and this support site.</p>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="../../">
+        <span class="brand-mark" aria-hidden="true">R</span>
+        <span>RestGo</span>
+      </a>
+      <nav class="doc-tabs" aria-label="Legal documents">
+        <a href="../privacy/" aria-current="page">Privacy Policy</a>
+        <a href="../terms/">Terms of Use</a>
+        <a href="../support/">Support</a>
+      </nav>
+    </header>
 
-    <h2>Introduction</h2>
-    <p>Fitness Timer is designed to be local-first. It has no developer account system, no ads, no analytics, no tracking, or custom backend. The app does not sell personal information.</p>
+    <nav class="lang-nav" aria-label="Language switcher">
+      <a href="../../zh-Hans/privacy/">简体中文</a>
+      <a href="../../zh-Hant/privacy/">繁體中文</a>
+      <a href="../../en/privacy/" aria-current="page">English</a>
+      <a href="../../ja/privacy/">日本語</a>
+      <a href="../../fr/privacy/">Français</a>
+      <a href="../../ko/privacy/">한국어</a>
+      <a href="../../de/privacy/">Deutsch</a>
+    </nav>
 
-    <h2>Data Stored on Your Device</h2>
-    <p>Your workout plans, custom exercises, workout history, settings, and related app data are stored on your device. You control that local data through the app and your device settings.</p>
+    <main class="legal-card">
+      <p class="doc-meta">Effective Date: November 27, 2026</p>
+      <h1>Privacy Policy</h1>
+      <p class="lead">RestGo is a local-first fitness timer and training companion for iPhone, Apple Watch, and Apple TV. This policy explains how RestGo handles your workout data and system permissions.</p>
 
-    <h2>Optional iCloud Sync</h2>
-    <p>Pro users can choose to sync selected workout plans, custom exercises, and workout history using Apple CloudKit in the user’s private iCloud database. Sync is optional and requires an iCloud account.</p>
-    <p>By default, private CloudKit content is owned by and available only to you. It counts against your iCloud storage quota and is not visible in the developer portal. Apple provides the iCloud service subject to its own terms and privacy practices.</p>
+      <div class="summary-box">
+        <strong>Privacy at a Glance</strong>
+        <p>RestGo runs without any developer-operated backend servers, contains no third-party advertising or analytics SDKs, and never collects, uploads, or sells your workout or health data. Your plans and workout history stay on your device by default.</p>
+      </div>
 
-    <h2>Purchases</h2>
-    <p>Fitness Timer offers optional Pro purchases through Apple StoreKit. Apple processes payments and purchase records; Hanbin Wang does not receive your payment-card data. Apple may provide purchase or entitlement information needed for the app to unlock or restore Pro features.</p>
+      <section>
+        <h2>1. Local-First Storage &amp; Zero External Collection</h2>
+        <p>Your interval presets, custom workout plans, completed session history, muscle heatmap logs, and app preferences are stored locally on your device by default. RestGo requires no account sign-up and never transmits your personal workout data to developer servers.</p>
+      </section>
 
-    <h2>Support Communications</h2>
-    <p>If you email support, we receive the email address you use, the contents of your message, and any information or attachments you choose to send. We use this information only to respond to and resolve your support request. Please do not send sensitive health, payment-card, or other unnecessary personal information.</p>
+      <section>
+        <h2>2. Optional iCloud Private Sync (Apple CloudKit)</h2>
+        <p>If you enable iCloud Sync in RestGo Settings, your workout plans, history, and preferences sync through Apple CloudKit into your personal private iCloud database so they remain consistent across your iPhone, Apple Watch, and Apple TV.</p>
+        <ul>
+          <li>Synced data resides solely in your private Apple iCloud container under Apple's privacy and encryption safeguards.</li>
+          <li>The developer cannot access, read, or export your private iCloud database.</li>
+          <li>You can disable iCloud Sync at any time in RestGo Settings or iOS iCloud Settings.</li>
+        </ul>
+      </section>
 
-    <h2>Data We Do Not Collect</h2>
-    <p>The app does not use analytics, advertising, or tracking technologies. It does not use a developer account system or custom backend, and it does not collect your workout data for the developer’s own use. This site has no forms, cookies, remote fonts, analytics, or third-party JavaScript.</p>
+      <section>
+        <h2>3. Optional Apple Health (HealthKit) Integration</h2>
+        <p>Only when you grant explicit permission, RestGo interacts with Apple Health (HealthKit):</p>
+        <ul>
+          <li><strong>Write access:</strong> Saves completed workout sessions and estimated active energy to your Apple Health record.</li>
+          <li><strong>Read access:</strong> Reads live heart rate during active workouts (for example, from Apple Watch) solely to display real-time heart rate on screen and on an optional big-screen display if you enable that toggle.</li>
+        </ul>
+        <p>HealthKit data is never sent to external servers, never used for advertising or marketing, and never shared with third parties. You may revoke Health permissions at any time in iOS Settings &rarr; Health &rarr; Data Access &amp; Devices.</p>
+      </section>
 
-    <h2>Retention and Deletion</h2>
-    <p>Local data remains on your device until you delete it in the app or remove the app, subject to your device and backup settings. You can turn optional iCloud sync off without deleting local data.</p>
-    <p>The app’s <strong>Delete iCloud Data</strong> action disables sync and removes the app’s private CloudKit zone. It retains your on-device data. Deletion is subject to Apple’s processing and any applicable backup or recovery behavior. Support emails are retained only as long as reasonably needed to respond to and maintain the support record, unless a longer period is required by law.</p>
+      <section>
+        <h2>4. Optional Local Network Casting (Bonjour / LAN Cast)</h2>
+        <p>When you cast a workout to an Apple TV or to a browser via LAN Web Cast, RestGo uses Apple's Local Network / Bonjour discovery to communicate directly with devices on the same Wi-Fi network. Only live session state (timer, phase, exercise name, and optionally live heart rate when explicitly enabled) is transmitted, and all traffic stays strictly inside your local network without external cloud relays.</p>
+      </section>
 
-    <h2>Security</h2>
-    <p>We use the security controls supplied by iOS, StoreKit, and CloudKit for the features described above. No method of storage or transmission is completely secure, so we cannot guarantee absolute security.</p>
+      <section>
+        <h2>5. On-Device Intelligence &amp; Voice Cues</h2>
+        <ul>
+          <li><strong>Smart Workout Generation:</strong> Workout generation and coaching notes run on-device (using on-device Apple Intelligence / Foundation Models where supported). Your prompts and notes are not sent to developer servers.</li>
+          <li><strong>Offline Voice Cues:</strong> Spoken guidance uses bundled offline voice clips and Apple's on-device speech synthesizer (AVSpeechSynthesizer) for custom exercise names. RestGo never requests microphone access or records audio.</li>
+        </ul>
+      </section>
 
-    <h2>Children’s Privacy</h2>
-    <p>Fitness Timer is not directed to children under 13, and we do not knowingly collect personal information from children through the app. If you believe a child has sent personal information through support email, contact us so we can address the request.</p>
+      <section>
+        <h2>6. In-App Purchases &amp; Subscriptions (StoreKit 2)</h2>
+        <p>All RestGo Pro purchases and subscriptions (Monthly, Yearly, and Lifetime) are billed and managed directly by Apple via the App Store (StoreKit 2). RestGo only verifies your entitlement locally through StoreKit and never receives or stores your payment card or Apple Account billing details.</p>
+      </section>
 
-    <h2>International Users</h2>
-    <p>The app may be used outside the United States. Optional iCloud sync and App Store purchases are provided by Apple and may involve processing under Apple’s applicable terms and privacy practices. Your mandatory local privacy and consumer rights remain unaffected where they apply.</p>
+      <section>
+        <h2>7. Your Data Controls</h2>
+        <p>You retain full control over your data. You can export or delete workout records and custom plans inside the app, disable iCloud Sync at any time, or delete all local app data by uninstalling RestGo.</p>
+      </section>
 
-    <h2>Changes</h2>
-    <p>We may update this Privacy Policy when the app’s data practices or applicable requirements change. We will post the updated policy here and revise the effective date.</p>
+      <section>
+        <h2>8. Children's Privacy &amp; Policy Updates</h2>
+        <p>RestGo does not knowingly collect personal information from users of any age. If we update this Privacy Policy to reflect new features or legal requirements, we will publish the revised policy on this page with an updated effective date.</p>
+      </section>
 
-    <h2>Contact</h2>
-    <p>For privacy questions or requests, contact Hanbin Wang at <a href="mailto:hanbinw82@gmail.com">hanbinw82@gmail.com</a>.</p>
-  </main>
-  <footer><a href="../terms/">Terms of Use</a> · <a href="../support/">Support</a></footer>
+      <section>
+        <h2>9. Contact Us</h2>
+        <p>If you have any questions about this Privacy Policy or your data rights, please contact us at <a href="mailto:hanbinw82@gmail.com">hanbinw82@gmail.com</a>.</p>
+      </section>
+
+      <footer class="site-footer">
+        <span>RestGo · English</span>
+        <span>Support: <a href="mailto:hanbinw82@gmail.com">hanbinw82@gmail.com</a></span>
+      </footer>
+    </main>
+  </div>
 </body>
 </html>

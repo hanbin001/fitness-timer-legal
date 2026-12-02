@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Politique de confidentialité — RestGo</title>
+  <meta name="description" content="Politique de confidentialité de RestGo : stockage local prioritaire, synchronisation iCloud privée optionnelle, Apple Santé, diffusion sur réseau local et intelligence sur l'appareil.">
+  <link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="../../">
+        <span class="brand-mark" aria-hidden="true">R</span>
+        <span>RestGo</span>
+      </a>
+      <nav class="doc-tabs" aria-label="Documents juridiques">
+        <a href="../privacy/" aria-current="page">Confidentialité</a>
+        <a href="../terms/">Conditions</a>
+        <a href="../support/">Assistance</a>
+      </nav>
+    </header>
+
+    <nav class="lang-nav" aria-label="Sélecteur de langue">
+      <a href="../../zh-Hans/privacy/">简体中文</a>
+      <a href="../../zh-Hant/privacy/">繁體中文</a>
+      <a href="../../en/privacy/">English</a>
+      <a href="../../ja/privacy/">日本語</a>
+      <a href="../../fr/privacy/" aria-current="page">Français</a>
+      <a href="../../ko/privacy/">한국어</a>
+      <a href="../../de/privacy/">Deutsch</a>
+    </nav>
+
+    <main class="legal-card">
+      <p class="doc-meta">Date d’entrée en vigueur : 27 novembre 2026</p>
+      <h1>Politique de confidentialité</h1>
+      <p class="lead">RestGo est un minuteur sportif et compagnon d’entraînement conçu en priorité pour un fonctionnement local sur iPhone, Apple Watch et Apple TV. Cette politique explique comment RestGo traite vos données d’entraînement et autorisations système.</p>
+
+      <div class="summary-box">
+        <strong>L’essentiel en un coup d’œil</strong>
+        <p>RestGo ne repose sur aucun serveur backend géré par le développeur, n’intègre aucun SDK publicitaire ou d’analyse tiers et ne collecte, ne transfère ni ne vend jamais vos données sportives ou de santé. Vos séances restent par défaut sur votre appareil.</p>
+      </div>
+
+      <section>
+        <h2>1. Stockage local prioritaire, aucune collecte externe</h2>
+        <p>Vos préréglages d’intervalles, programmes personnalisés, historiques d’entraînement, cartes musculaires et préférences sont stockés localement sur votre appareil par défaut. RestGo ne nécessite aucune création de compte et ne transmet jamais vos données personnelles d’entraînement à des serveurs tiers.</p>
+      </section>
+
+      <section>
+        <h2>2. Synchronisation iCloud privée optionnelle (Apple CloudKit)</h2>
+        <p>Si vous activez la synchronisation iCloud dans les réglages de RestGo, vos programmes, historiques et préférences sont synchronisés via Apple CloudKit dans votre base de données iCloud privée afin de rester à jour entre votre iPhone, votre Apple Watch et votre Apple TV.</p>
+        <ul>
+          <li>Les données restent exclusivement dans votre conteneur privé Apple iCloud, protégé par les garanties de confidentialité et de chiffrement d’Apple.</li>
+          <li>Le développeur ne peut ni accéder à votre base iCloud privée, ni la consulter ou l’exporter.</li>
+          <li>Vous pouvez désactiver la synchronisation à tout moment dans les réglages de RestGo ou dans les réglages iCloud d’iOS.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>3. Intégration optionnelle avec Apple Santé (HealthKit)</h2>
+        <p>Uniquement avec votre autorisation explicite, RestGo interagit avec Apple Santé (HealthKit) :</p>
+        <ul>
+          <li><strong>Écriture :</strong> enregistre vos séances terminées et l’énergie active estimée dans Apple Santé.</li>
+          <li><strong>Lecture :</strong> lit la fréquence cardiaque en direct pendant l’effort (par exemple depuis l’Apple Watch) uniquement pour l’afficher à l’écran et, si vous activez l’option correspondante, sur grand écran.</li>
+        </ul>
+        <p>Les données HealthKit ne sont jamais envoyées vers des serveurs externes, jamais utilisées à des fins publicitaires ou marketing et jamais partagées avec des tiers. Vous pouvez révoquer ces accès à tout moment dans Réglages iOS &rarr; Santé &rarr; Accès aux données et appareils.</p>
+      </section>
+
+      <section>
+        <h2>4. Diffusion sur réseau local optionnelle (Bonjour / LAN Cast)</h2>
+        <p>Lorsque vous diffusez une séance vers une Apple TV ou un navigateur sur votre réseau Wi-Fi local, RestGo utilise la découverte locale Bonjour pour communiquer directement avec les appareils du même réseau. Seul l’état en direct de la séance (minuteur, phase, exercice et, uniquement si activé, fréquence cardiaque) est transmis, sans jamais transiter par des serveurs cloud externes.</p>
+      </section>
+
+      <section>
+        <h2>5. Intelligence sur l’appareil et guidage vocal</h2>
+        <ul>
+          <li><strong>Génération intelligente de séances :</strong> la création de séances et l’analyse de vos notes s’exécutent localement sur l’appareil (y compris via Apple Intelligence / Foundation Models sur les appareils compatibles). Vos saisies ne sont pas envoyées à des serveurs externes.</li>
+          <li><strong>Guidage vocal hors ligne :</strong> les annonces reposent sur des extraits vocaux hors ligne intégrés et sur la synthèse vocale locale d’Apple (AVSpeechSynthesizer) pour les noms d’exercices personnalisés. RestGo n’accède jamais au microphone et n’enregistre aucun son.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>6. Achats intégrés et abonnements (StoreKit 2)</h2>
+        <p>Tous les achats et abonnements RestGo Pro (Mensuel, Annuel et À vie) sont facturés et gérés directement par Apple via l’App Store (StoreKit 2). RestGo vérifie uniquement votre statut d’accès sur l’appareil et ne reçoit ni ne stocke jamais vos coordonnées bancaires ou de facturation Apple.</p>
+      </section>
+
+      <section>
+        <h2>7. Contrôle et suppression de vos données</h2>
+        <p>Vous gardez le contrôle total de vos données : vous pouvez exporter ou supprimer des séances et programmes dans l’application, désactiver la synchronisation iCloud ou effacer toutes les données locales en désinstallant RestGo.</p>
+      </section>
+
+      <section>
+        <h2>8. Confidentialité des enfants et mises à jour</h2>
+        <p>RestGo ne collecte sciemment aucune donnée personnelle d’utilisateurs, quel que soit leur âge. En cas d’évolution de cette politique, la version révisée sera publiée sur cette page avec une nouvelle date d’entrée en vigueur.</p>
+      </section>
+
+      <section>
+        <h2>9. Contact</h2>
+        <p>Pour toute question relative à cette politique de confidentialité ou à vos droits, écrivez-nous à <a href="mailto:hanbinw82@gmail.com">hanbinw82@gmail.com</a>.</p>
+      </section>
+
+      <footer class="site-footer">
+        <span>RestGo · Français</span>
+        <span>Assistance : <a href="mailto:hanbinw82@gmail.com">hanbinw82@gmail.com</a></span>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>
